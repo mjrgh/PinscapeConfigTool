@@ -11,3 +11,9 @@ For more information and binary downloads, visit the
 
 The Pinscape Controller KL25Z firmware source code repository can be found here:
 [https://github.com/mjrgh/Pinscape_Controller/](https://github.com/mjrgh/Pinscape_Controller/)
+
+## Linux and MacOS
+
+This Config Tool only runs on Windows. [Pinscape KL25Z Config](https://github.com/francisdb/pinscape-kl25z-config)
+is an independent port for Linux, MacOS and Windows, with a window and a command line.
+It uses the same `.psconfig` files.
